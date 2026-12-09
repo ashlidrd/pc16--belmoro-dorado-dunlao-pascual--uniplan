@@ -43,3 +43,10 @@ An offline-capable standalone Flutter application that helps college students or
    ```bash
    git clone [https://github.com/ashlidrd/pc16--belmoro-dorado-dunlao-pascual--uniplan.git](https://github.com/ashlidrd/pc16--belmoro-dorado-dunlao-pascual--uniplan.git)
    cd pc16--belmoro-dorado-dunlao-pascual--uniplan
+
+   ## Folder Structure
+- `lib/models/` - Data models (`Subject`, `AcademicTask`)
+- `lib/screens/` - UI screens
+- `lib/widgets/` - Reusable custom widgets
+- `lib/theme/` - Light and dark themes
+- `lib/data/` - Preloaded sample data
